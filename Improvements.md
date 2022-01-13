@@ -9,7 +9,7 @@
 
 ## Scalability
 
-* Circuit breaker on HttpClient -- Could
+* Circuit breaker on HttpClient -- Could also move auth logic here
 * Mongo clustering
 * Multiple instances (k8s)
 
